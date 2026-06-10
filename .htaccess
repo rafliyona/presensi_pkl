@@ -1,0 +1,8 @@
+# Nonaktifkan directory listing untuk keamanan
+Options -Indexes
+
+# Mengaktifkan engine mod_rewrite Apache
+RewriteEngine On
+
+# Block akses langsung ke folder config/ dari browser
+RewriteRule ^config/.*$ - [F,L]

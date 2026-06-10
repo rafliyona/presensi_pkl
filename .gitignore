@@ -1,0 +1,12 @@
+# Environment files
+.env
+
+# Log files
+*.log
+
+# Exported and uploaded folders
+exports/
+uploads/
+
+# Dependency directory
+vendor/
